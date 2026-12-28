@@ -1,0 +1,22 @@
+[Unit]
+Description=Karakeep Bookmark Hub
+After=network.target
+
+[Service]
+Type=simple
+User=karakeep-sso
+Group=karakeep-sso
+ExecStart=/usr/local/karakeep-sso/bin/karakeep-sso
+Environment=DATA_DIR=/usr/local/karakeep-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/karakeep-sso/data /usr/local/karakeep-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
