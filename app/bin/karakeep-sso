@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/local/karakeep-sso/bin/gateway_server.py --app karakeep-sso --adapter karakeep
