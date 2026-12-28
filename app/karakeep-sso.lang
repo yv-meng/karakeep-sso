@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: Karakeep 的 TOS 认证网关、访问审计与 webhook 事件入口；把书签/列表/标签/高亮/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: Karakeep 的 TOS 认证网关、访问审计与 webhook 事件入口；把书签/列表/标签/高亮/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: Karakeep 的 TOS 认证网关、访问审计与 webhook 事件入口；把书签/列表/标签/高亮/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: Karakeep 的 TOS 认证网关、访问审计与 webhook 事件入口；把书签/列表/标签/高亮/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Karakeep Bookmark Hub"
+auth = "Awa"
+descript = "Karakeep Bookmark Hub: TOS-authenticated gateway, access audit and webhook event bridge for Karakeep. Normalizes bookmark, list, tag, highlight, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/karakeep-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
